@@ -1,0 +1,22 @@
+{
+  "name": "resqtrack",
+  "version": "1.0.0",
+  "description": "ResQTrack - Vehicle Checkpoint Monitoring & Emergency Rescue Management System",
+  "scripts": {
+    "dev": "powershell -Command \"Start-Process npm -ArgumentList 'run dev' -WorkingDirectory 'server'; Start-Process npm -ArgumentList 'run dev' -WorkingDirectory 'client'\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build"
+  },
+  "keywords": [
+    "resqtrack",
+    "mern",
+    "vehicle-monitoring",
+    "checkpoint",
+    "emergency-rescue",
+    "police-dashboard"
+  ],
+  "author": "ResQTrack Engineering Team",
+  "license": "ISC"
+}
